@@ -1,0 +1,5 @@
+# AdMob (Google)
+google.com, pub-1850382816682567, DIRECT, f08c47fec0942fa0
+
+# Appodeal
+appodeal.com, 0c9c766d36ae3c8937eb49626d29e106565555efb28ddad0, DIRECT
